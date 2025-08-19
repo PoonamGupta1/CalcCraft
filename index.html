@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@400..800&family=Merriweather:ital,opsz,wght@0,18..144,300..900;1,18..144,300..900&family=Mozilla+Headline:wght@200..700&family=Playwrite+AU+QLD:wght@100..400&family=Playwrite+HU:wght@100..400&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+        rel="stylesheet">
+   <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="container">
+        <div class="result-container">
+            <p class="result"></p>
+        </div>
+        <div class="calculator">
+            <div class="first-row">
+                <button onclick="remove()" class="clear">C</button>
+                <button onclick="calculateGame('%')">%</button>
+                <button onclick="backspace()" class="backspace">⌫</button>
+                <button onclick="calculateGame('/')" class="operation">÷</button>
+            </div>
+
+            <div class="second-row">
+                <button onclick="calculateGame('7')" onkeydown="handle(event)">7</button>
+                <button onclick="calculateGame('8')">8</button>
+                <button onclick="calculateGame('9')">9</button>
+                <button onclick="calculateGame('*')" class="operation">×</button>
+            </div>
+
+            <div class="third-row">
+                <button onclick="calculateGame('4')">4</button>
+                <button onclick="calculateGame('5')">5</button>
+                <button onclick="calculateGame('6')">6</button>
+                <button onclick="calculateGame('-')" class="operation">-</button>
+            </div>
+
+            <div class="fouth-row">
+                <button onclick="calculateGame('1')">1</button>
+                <button onclick="calculateGame('2')">2</button>
+                <button onclick="calculateGame('3')">3</button>
+                <button onclick="calculateGame('+')" class="operation">+</button>
+            </div>
+
+            <div class="fifth-row">
+                <button onclick="calculateGame('00')">00</button>
+                <button onclick="calculateGame('0')">0</button>
+                <button onclick="calculateGame('.')">.</button>
+                <button onclick="result()" class="operation" >=</button>
+            </div>
+            </p>
+        </div>
+    </div>  
+    <script src="script.js"></script>
+</body>
+
+</html>
